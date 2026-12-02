@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hekim Lokman | Acılı Şalgam Suyu</title>
+<meta name="description" content="Hekim Lokman acılı şalgam suyu. Lezzetin zirvesi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500&family=Young+Serif&display=swap" rel="stylesheet">
+<style>
+:root{
+  --base:#1a0a25; --violet:#4b1768; --juice:#7a2a8f; --gold:#d6a83c; --cream:#f3e9d2; --chili:#c93a22;
+  --serif:"Young Serif",Georgia,"Times New Roman",serif;
+  --sans:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--base);color:var(--cream);font:400 1.0625rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+
+header{position:absolute;inset:0 0 auto;z-index:2}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:1.4rem}
+.brand{font:1.15rem var(--serif);color:var(--gold);text-decoration:none}
+nav a{margin-left:1.5rem;text-decoration:none;opacity:.85}
+nav a:hover{opacity:1;color:var(--gold)}
+
+.hero{min-height:100svh;display:grid;align-items:center;
+  background:radial-gradient(ellipse 45% 55% at 72% 55%,var(--violet),transparent 70%),var(--base);padding-block:6rem 3rem}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+h1{font:clamp(2.8rem,8.2vw,6.4rem)/.98 var(--serif);color:var(--gold);letter-spacing:-.01em;animation:fade 1s .5s both}
+.lead{max-width:30rem;margin-top:1.6rem;font-size:1.2rem;animation:fade 1s .7s both}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem;animation:fade 1s .9s both}
+.btn{display:inline-block;padding:.85rem 1.6rem;border:1.5px solid var(--gold);border-radius:999px;text-decoration:none;font-weight:500}
+.btn.main{background:var(--gold);color:var(--base)}
+.btn:hover{background:var(--cream);border-color:var(--cream);color:var(--base)}
+.bottle{width:min(100%,300px);justify-self:center;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5));animation:rise 1.3s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(80px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+
+section{padding-block:5.5rem}
+h2{font:clamp(1.9rem,4.5vw,3rem)/1.1 var(--serif);color:var(--gold);margin-bottom:1.2rem}
+.product{background:var(--violet)}
+.product .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem}
+.product p{max-width:34rem}
+dl div{padding:1.1rem 0 1.1rem 1.2rem;border-left:3px solid var(--gold)}
+dl div+div{margin-top:.6rem}
+dl div:nth-child(2){border-color:var(--chili)}
+dt{font:1.2rem var(--serif);color:var(--cream)}
+dd{opacity:.85}
+.serve p{max-width:38rem}
+.contact{background:var(--cream);color:var(--base);text-align:left}
+.contact h2{color:var(--violet)}
+.contact .btn{border-color:var(--violet);color:var(--violet)}
+.contact .btn.main{background:var(--violet);color:var(--cream)}
+.contact .btn:hover{background:var(--base);border-color:var(--base);color:var(--cream)}
+footer{padding-block:2rem;text-align:center;font-size:.9rem;opacity:.7}
+
+@media (max-width:760px){
+  .hero .wrap,.product .wrap{grid-template-columns:1fr}
+  .bottle{width:200px;order:-1}
+  .hero{padding-top:7rem}
+  nav a{margin-left:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  h1,.lead,.btns,.bottle{animation:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#">Hekim Lokman</a>
+    <nav><a href="#urun">Ürün</a><a href="#siparis">İletişim</a></nav>
+  </div>
+</header>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#">Hekim Lokman</a>
+    <nav><a href="#urun">Ürün</a><a href="#siparis">İletişim</a></nav>
+  </div>
+</header>
+
+
+<main>
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>LEZZETİN ZİRVESİ</h1>
+      <h1>DOĞAL-FERAH-NEFİS</h1>
+      <p class="lead">Hekim Lokman acılı şalgam suyu. Buz gibi içilir, sofranın yanına yakışır.</p>
+      <div class="btns">
+        <a class="btn main" href="#siparis">Sipariş ver</a>
+        <a class="btn" href="#urun">Ürünü gör</a>
+      </div>
+    </div>
+
+    <svg class="bottle" viewBox="0 0 200 510" role="img" aria-label="Hekim Lokman şalgam suyu şişesi">
+      <defs>
+        <linearGradient id="juice" x1="0" x2="1">
+          <stop offset="0" stop-color="#5a1a78"/><stop offset=".5" stop-color="#8a34a3"/><stop offset="1" stop-color="#4b1768"/>
+        </linearGradient>
+        <clipPath id="glass"><path id="shape" d="M86 44V120C86 160 40 170 40 220V470Q40 492 62 492H138Q160 492 160 470V220C160 170 114 160 114 120V44Z"/></clipPath>
+      </defs>
+      <rect x="82" y="10" width="36" height="34" rx="5" fill="#5a1a78"/>
+      <rect x="82" y="10" width="36" height="6" rx="3" fill="#7a2a8f"/>
+      <use href="#shape" fill="#2a1038" stroke="#d6a83c" stroke-opacity=".35"/>
+      <g clip-path="url(#glass)">
+        <rect x="30" y="112" width="140" height="390" fill="url(#juice)"/>
+        <rect x="40" y="270" width="120" height="150" fill="#150a1d"/>
+        <rect x="40" y="270" width="120" height="150" fill="none" stroke="#d6a83c" stroke-width="2"/>
+        <path d="M82 306L86 289L93 299L100 285L107 299L114 289L118 306Z" fill="#d6a83c"/>
+        <rect x="82" y="306" width="36" height="4" fill="#d6a83c"/>
+        <text x="100" y="332" text-anchor="middle" font-family="Young Serif,Georgia,serif" font-size="12.5" fill="#d6a83c" textLength="102" lengthAdjust="spacingAndGlyphs">HEKİM LOKMAN</text>
+        <text x="100" y="352" text-anchor="middle" font-family="Outfit,sans-serif" font-size="14" fill="#f3e9d2">Şalgam Suyu</text>
+        <text x="100" y="368" text-anchor="middle" font-family="Outfit,sans-serif" font-size="9" letter-spacing="2" fill="#d6a83c">ACILI</text>
+        <circle cx="92" cy="395" r="9" fill="#8a34a3"/><circle cx="110" cy="397" r="8" fill="#a24bb8"/>
+        <path d="M92 386q-4-9 2-12M110 389q2-9 8-10" stroke="#7bbf5a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <g fill="#fff" fill-opacity=".35">
+          <circle cx="58" cy="150" r="1.8"/><circle cx="144" cy="190" r="2"/><circle cx="66" cy="235" r="1.5"/>
+          <circle cx="140" cy="440" r="1.8"/><circle cx="56" cy="455" r="2"/><circle cx="125" cy="255" r="1.4"/>
+        </g>
+        <path d="M54 210V460" stroke="#fff" stroke-opacity=".16" stroke-width="7" stroke-linecap="round"/>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<section class="product" id="urun">
+  <div class="wrap">
+    <div>
+      <h2>Acılı şalgam suyu</h2>
+      <p>Mor şalgamın tanıdık ekşi tadı, acı biberin yanışıyla bir araya geliyor. Tek yudumda doyuran, sofradan eksik olmayan bir içecek.</p>
+    </div>
+    <dl>
+      <div><dt>Doğal ve lezzetli</dt><dd>Etiketindeki söz bu: şalgamın kendi tadı öne çıkıyor.</dd></div>
+      <div><dt>Acılı</dt><dd>Acı sevenler için, tadı baskılamadan.</dd></div>
+      <div><dt>Soğuk servis</dt><dd>Buzlu bardakta ya da buz gibi şişeden.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="serve">
+  <div class="wrap">
+    <h2>Sofrada yanına ne gider?</h2>
+    <p>Adana kebap, lahmacun, kuru fasulye ve pilav yanında şalgam suyu en çok yakıştığı yerde. Yağlı yemeğin ardından ağzı toparlar.</p>
+  </div>
+</section>
+
+<section class="contact" id="siparis">
+  <div class="wrap">
+    <h2>Sipariş ve sorular</h2>
+    <p>Sipariş vermek ya da bayilik sormak için bize yaz.</p>
+    <div class="btns" style="animation:none">
+      <!-- Aşağıdaki bağlantıları kendi Instagram ve e-posta adresinle değiştir -->
+      <a class="btn main" href="https://www.instagram.com/hekimsalgam?avpt=ODJrb3Q1OXp4cGp1">Instagram’dan yaz</a>
+      <a class="btn" href="hekimsalgam@gmail.com">E-posta gönder</a>
+      <a class="btn main" href="https://www.instagram.com/tavimli?lqvp=eHcyMTkyZGl6NTJk">Sitenin yapımcısı</a>
+      <a class="btn" href="https://wa.me/+905538127301">WHATSAPP'TAN İLETİŞİM KUR</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Hekim Lokman. Tüm hakları saklıdır.</footer>
+
+<footer>© YAPIMCI: YUSUF BİNGÖL </>  </footer>
+
+</body>
+</html>
