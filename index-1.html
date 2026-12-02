@@ -1,0 +1,1037 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hekim Lokman | Acılı Şalgam Suyu & Menü</title>
+<meta name="description" content="Hekim Lokman Şalgam Suyu — Doğal, ferah ve nefis. Döner, dürüm, sandviç, meşrubat ve şalgam menüsü. WhatsApp üzerinden sipariş.">
+<meta name="theme-color" content="#170d1d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hekim Lokman | Şalgamın karakterli lezzeti">
+<meta property="og:description" content="Doğal • Ferah • Nefis. Hekim Lokman Şalgam Suyu ve mutfak menüsü.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Young+Serif&display=swap" rel="stylesheet">
+<style>
+:root{
+  --base:#170d1d; --violet:#32133f; --juice:#78358b; --gold:#d9b56b; --cream:#fbf4e8; --chili:#d85b3e;
+  --ease:cubic-bezier(.2,.75,.25,1); --spring:cubic-bezier(.34,1.56,.64,1);
+  --serif:"Young Serif",Georgia,"Times New Roman",serif;
+  --sans:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{background:radial-gradient(ellipse at 78% 7%,rgba(111,49,126,.2),transparent 34rem),radial-gradient(ellipse at 0% 52%,rgba(117,56,46,.11),transparent 30rem),var(--base);color:var(--cream);font:400 1.0625rem/1.65 var(--sans);letter-spacing:.005em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+::selection{background:var(--gold);color:var(--base)}
+img,svg{max-width:100%}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1160px,100% - 3rem);margin-inline:auto}
+.prog{position:fixed;inset:0 0 auto;height:3px;z-index:20;background:linear-gradient(90deg,var(--gold),var(--cream));transform:scaleX(0);transform-origin:0 50%}
+
+/* ===== HEADER ===== */
+header{position:fixed;inset:0 0 auto;z-index:20;background:linear-gradient(180deg,rgba(23,13,29,.92),rgba(23,13,29,.12));transition:background .5s var(--ease),box-shadow .5s var(--ease);animation:down .9s var(--ease) both}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:1.05rem;transition:padding .5s var(--ease)}
+header.scrolled{background:rgba(23,13,29,.88);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(217,181,107,.15)}
+header.scrolled .wrap{padding-block:.72rem}
+.brand{font:1.28rem var(--serif);color:var(--gold);text-decoration:none;letter-spacing:.02em;display:inline-flex;align-items:center;gap:.5rem;white-space:nowrap}
+.brand:before{content:"✦";font:1rem var(--sans);color:var(--cream)}
+nav{display:flex;align-items:center;gap:.15rem;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+nav::-webkit-scrollbar{display:none}
+nav a{font-size:.92rem;letter-spacing:.02em;text-decoration:none;opacity:.9;padding:.45rem .8rem;border-radius:999px;margin-left:.15rem;border:1px solid transparent;transition:background .3s,border-color .3s,transform .4s var(--spring),color .3s}
+nav a:hover{opacity:1;color:var(--gold);background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);transform:scale(1.06)}
+nav .loginbtn{flex:none;margin-left:.5rem;font:600 .85rem var(--sans);color:var(--gold);background:transparent;border:1px solid rgba(217,181,107,.55);border-radius:999px;padding:.5rem .9rem;cursor:pointer;transition:background .3s,color .3s,transform .4s var(--spring);max-width:9rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+nav .loginbtn:hover{background:var(--gold);color:var(--base);transform:scale(1.06)}
+
+/* ===== HERO ===== */
+.hero{position:relative;overflow:hidden;min-height:min(850px,100svh);display:grid;align-items:center;padding:9rem 0 6rem;
+  background:radial-gradient(ellipse 38% 55% at 75% 52%,rgba(120,53,139,.42),transparent 75%),radial-gradient(ellipse 28% 34% at 15% 82%,rgba(216,91,62,.10),transparent 75%)}
+.hero:after{content:"";position:absolute;width:min(58vw,680px);aspect-ratio:1;border:1px solid rgba(217,181,107,.12);border-radius:50%;right:-13%;top:14%;box-shadow:0 0 0 42px rgba(217,181,107,.025),0 0 0 90px rgba(217,181,107,.018);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:3rem;align-items:center;position:relative;z-index:1}
+.hero .wrap>div:first-child{position:relative;z-index:2}
+.hero .wrap>div:first-child:before{content:"ADANA’DAN SOFRANA";display:inline-flex;align-items:center;gap:.65rem;color:var(--gold);font-size:.75rem;font-weight:600;letter-spacing:.24em;margin-bottom:1.5rem}
+h1{font:clamp(3.2rem,7.4vw,7.2rem)/.96 var(--serif);color:var(--gold);letter-spacing:-.055em;animation:titleIn 1.2s var(--ease) .3s both}
+h1+h1{font-size:clamp(1.25rem,2.5vw,2rem);letter-spacing:.18em;line-height:1.35;color:var(--cream);margin-top:1rem;animation:up .9s var(--ease) .55s both}
+.lead{max-width:31rem;color:rgba(251,244,232,.78);font-size:1.13rem;line-height:1.8;margin-top:1.6rem;animation:up .9s var(--ease) .8s both}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.hero .btns{animation:up .9s var(--ease) 1s both}
+.btn{position:relative;overflow:hidden;display:inline-block;padding:.92rem 1.5rem;font-size:.92rem;font-weight:600;letter-spacing:.015em;border-radius:999px;text-decoration:none;cursor:pointer;
+  border:1px solid rgba(251,244,232,.28);background:rgba(255,255,255,.035);color:var(--cream);
+  transition:transform .28s var(--ease),background .25s,border-color .25s,color .25s,box-shadow .3s}
+.btn.main{background:var(--gold);border-color:var(--gold);color:#211322}
+.btn:hover{transform:translateY(-3px);background:var(--cream);border-color:var(--cream);color:var(--base);box-shadow:0 12px 34px rgba(0,0,0,.2)}
+.btn.main:hover{background:#f0d49a;border-color:#f0d49a}
+.btn::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 32%,rgba(255,255,255,.45) 50%,transparent 68%);transform:translateX(-130%);transition:transform .9s var(--ease)}
+.btn:hover::after{transform:translateX(130%)}
+.stage{width:min(100%,390px);justify-self:center;position:relative;z-index:1;will-change:transform}
+.stage:before{content:"";position:absolute;inset:13% 8% 8%;border-radius:50%;background:radial-gradient(circle,rgba(217,181,107,.18),transparent 68%);filter:blur(14px)}
+.bottle{position:relative;width:100%;display:block;filter:drop-shadow(0 35px 55px rgba(0,0,0,.55));animation:rise 1.4s var(--ease) .3s both,float 7s ease-in-out 1.8s infinite}
+.bub{position:absolute;bottom:-80px;left:var(--l);width:var(--s);height:var(--s);border-radius:50%;z-index:0;pointer-events:none;
+  background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.35),rgba(217,181,107,.12) 55%,transparent 72%);border:1px solid rgba(217,181,107,.25);
+  animation:bub calc(var(--t)*.7) linear var(--dl) infinite}
+
+/* ===== MARQUEE ===== */
+.band{background:var(--gold);color:#211322;padding:.92rem 0;overflow:hidden;white-space:nowrap}
+.band .track{display:inline-flex;width:max-content;animation:mq 15s linear infinite}
+.band p{font:1rem var(--serif);letter-spacing:.19em;white-space:nowrap}
+.band span{margin-inline:.9rem;opacity:.55}
+
+/* ===== GENEL BÖLÜMLER ===== */
+section{padding-block:clamp(4.5rem,8vw,7.5rem)}
+h2{font:clamp(2.2rem,4.5vw,3.8rem)/1.04 var(--serif);color:var(--gold);letter-spacing:-.035em;margin-bottom:1.2rem}
+.kick{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;font-weight:600;letter-spacing:.2em;color:var(--gold);margin-bottom:1rem}
+.kick::before{content:"";width:26px;height:1px;background:currentColor;opacity:.7}
+.product{background:linear-gradient(120deg,#2a1234,#35163f 65%,#25102e);border-block:1px solid rgba(217,181,107,.12)}
+.product .wrap{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.product p,.serve p,.bayi p{color:rgba(251,244,232,.76);line-height:1.85;max-width:34rem}
+.product dl div{border-left:2px solid var(--gold);padding:1.1rem 1.25rem;background:rgba(255,255,255,.025);border-radius:0 14px 14px 0;position:relative;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.product dl div+div{margin-top:.6rem}
+.product dl div:nth-child(2){border-color:var(--chili)}
+dt{font:1.12rem var(--serif);color:var(--cream)}
+dd{font-size:.92rem;color:rgba(251,244,232,.68)}
+
+/* ===== BOY SEÇİCİ ===== */
+.bx{background:linear-gradient(180deg,#1b1022,#25112f 65%,#1b1022);position:relative;overflow:hidden;--c:#d9b56b}
+.bx:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,rgba(120,53,139,.22),transparent 52%);pointer-events:none}
+.bx .wrap{max-width:620px;position:relative}
+.bx-top{display:flex;justify-content:flex-end}
+.bx-cart{font:600 .92rem var(--sans);color:var(--cream);background:rgba(251,244,232,.08);border:1px solid rgba(251,244,232,.2);border-radius:999px;padding:.7rem 1.1rem;cursor:pointer;transition:transform .3s var(--spring),background .3s}
+.bx-cart:hover{background:rgba(251,244,232,.16)}
+.bx-cart.pop{animation:bxpop .5s var(--spring)}
+.bx h2{text-align:center;margin:1.8rem 0 1.8rem;line-height:1.02;font-size:clamp(2.1rem,5vw,3.4rem);letter-spacing:-.04em}
+.bx h2 span{display:block}
+.bx h2 .o{color:transparent;-webkit-text-stroke:1px rgba(251,244,232,.35)}
+.bx-meta{display:flex;align-items:center;gap:.8rem;font-size:.85rem;font-weight:500;opacity:.9;letter-spacing:.06em}
+.bx-meta i{flex:1;border-top:1px dashed rgba(251,244,232,.35)}
+.bx-name{text-align:center;font:clamp(2.1rem,5vw,3rem)/1.1 var(--serif);color:var(--cream);margin-top:.7rem}
+.bx-stage{position:relative;width:min(88vw,460px);aspect-ratio:1/.98;margin:.5rem auto 0;display:flex;align-items:flex-end;justify-content:center;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}
+.bx-ring{position:absolute;width:86%;aspect-ratio:1;left:7%;bottom:7%;border-radius:50%;background:var(--c);transition:background .6s;box-shadow:0 25px 90px rgba(0,0,0,.2)}
+.bx-ghost{position:absolute;left:0;right:0;bottom:17%;text-align:center;font:clamp(110px,30vw,190px)/1 var(--serif);color:transparent;-webkit-text-stroke:1.5px rgba(251,244,232,.15);pointer-events:none}
+.bx-bw{position:relative;width:58%;z-index:2}
+.bx-bt{transform:scale(var(--s,1));transform-origin:50% 100%;filter:drop-shadow(0 18px 22px rgba(0,0,0,.35))}
+.bx-bt svg{display:block;width:100%;height:auto;overflow:visible}
+.bx-w1{animation:bxwv 3.2s linear infinite}
+.bx-w2{animation:bxwv 5s linear infinite reverse}
+.bx-b{animation:bxrise 4s ease-in infinite;opacity:0}
+.bx-row{display:flex;align-items:center;justify-content:space-between;max-width:440px;margin:-26px auto 0;gap:1rem;position:relative;z-index:3}
+.bx-arr{width:52px;height:52px;flex:0 0 52px;border-radius:50%;border:0;font-size:1.6rem;line-height:1;cursor:pointer;color:var(--base);transition:transform .25s var(--spring),background .6s}
+.bx-a1{background:var(--c)}
+.bx-a2{background:var(--cream)}
+.bx-buy{flex:1;justify-content:center;display:flex;align-items:center;gap:.7rem;font:1rem var(--serif);background:var(--gold);color:#211322;border:0;border-radius:999px;padding:1rem;cursor:pointer;transition:transform .25s var(--spring)}
+.bx-buy em{font-style:normal;opacity:.35}
+.bx-arr:active,.bx-buy:active,.bx-cart:active{transform:scale(.93)}
+.bx-note{text-align:center;margin-top:1.2rem;font-size:.98rem;color:rgba(251,244,232,.65)}
+.bx-dots{display:flex;justify-content:center;gap:.8rem;margin-top:1.1rem}
+.bx-dots button{width:13px;height:13px;border-radius:50%;border:2px solid var(--k);background:transparent;cursor:pointer;transition:background .3s,transform .4s var(--spring)}
+.bx-dots button.on{background:var(--k);transform:scale(1.25)}
+.bx-toast{position:fixed;left:50%;bottom:calc(104px + env(safe-area-inset-bottom,0px));transform:translate(-50%,160%);background:var(--cream);color:var(--base);padding:.8rem 1.2rem;border-radius:14px;font-weight:500;transition:transform .5s var(--spring);z-index:100;white-space:nowrap;max-width:92vw;overflow:hidden;text-overflow:ellipsis}
+.bx-toast.show{transform:translate(-50%,0)}
+
+/* ===== MENÜ · FAVORİLER · KATEGORİLER (krem zemin + mor/altın ışık) ===== */
+.mn{position:relative;overflow:hidden;color:#211322;border-block:1px solid rgba(217,181,107,.45);
+  background:radial-gradient(ellipse 55% 45% at 8% 0%,rgba(120,53,139,.18),transparent 62%),radial-gradient(ellipse 50% 45% at 96% 96%,rgba(217,181,107,.42),transparent 60%),linear-gradient(180deg,#faf4e8,#f1e6d2)}
+.mn:before,.mn:after{content:"";position:absolute;border-radius:50%;filter:blur(55px);z-index:0;pointer-events:none}
+.mn:before{width:min(44vw,400px);aspect-ratio:1;left:-10%;top:-14%;background:rgba(122,42,143,.3);animation:blob 13s ease-in-out infinite alternate}
+.mn:after{width:min(38vw,340px);aspect-ratio:1;right:-8%;bottom:-12%;background:rgba(217,181,107,.55);animation:blob 16s ease-in-out infinite alternate-reverse}
+.mn .wrap{position:relative;z-index:1}
+.mn .kick{color:var(--juice)}
+.mn h2{color:#35163f}
+.mn .sub2{color:rgba(33,19,34,.68);max-width:36rem;margin-top:.7rem;line-height:1.8}
+.favs{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:.9rem;margin-top:2rem}
+.cats{display:flex;gap:.55rem;overflow-x:auto;padding:.3rem .2rem 1.1rem;margin-top:1.6rem;scrollbar-width:none;-ms-overflow-style:none;scroll-snap-type:x proximity}
+.cats::-webkit-scrollbar{display:none}
+.cat{flex:none;scroll-snap-align:start;display:inline-flex;align-items:center;gap:.45rem;font:600 .85rem var(--sans);color:#35163f;background:rgba(255,255,255,.6);border:1px solid rgba(53,22,63,.18);border-radius:999px;padding:.6rem 1rem;cursor:pointer;transition:background .3s,color .3s,border-color .3s,box-shadow .35s,transform .4s var(--spring)}
+.cat:hover{background:#fff;border-color:rgba(217,181,107,.9);box-shadow:0 10px 22px rgba(53,22,63,.12);transform:translateY(-2px)}
+.cat.on{background:#35163f;color:#f5eddf;border-color:#35163f;box-shadow:0 12px 26px rgba(53,22,63,.28)}
+.cat i{font-style:normal;font-size:1rem;line-height:1}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(176px,1fr));gap:.9rem;margin-top:.2rem}
+.pcard{position:relative;text-align:left;font:inherit;color:inherit;background:rgba(255,255,255,.72);border:1px solid rgba(217,181,107,.4);border-radius:24px;padding:.78rem .78rem 1rem;cursor:pointer;overflow:hidden;box-shadow:0 12px 28px rgba(53,22,63,.1);-webkit-tap-highlight-color:transparent;
+  transition:transform .5s var(--spring),box-shadow .5s,border-color .35s}
+.pcard:hover{transform:translateY(-8px) scale(1.03);box-shadow:0 26px 52px rgba(53,22,63,.2);border-color:rgba(217,181,107,.95)}
+.pimg{position:relative;aspect-ratio:4/3;border-radius:18px;display:grid;place-items:center;overflow:hidden;background:radial-gradient(circle at 28% 22%,#fffaf0,#f2e4c9 58%,#e7d5b6)}
+.pimg:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 74% 84%,rgba(122,42,143,.26),transparent 62%)}
+.pimg b{position:relative;z-index:1;font-size:2.9rem;line-height:1;filter:drop-shadow(0 12px 16px rgba(53,22,63,.28));transition:transform .55s var(--spring)}
+.pcard:hover .pimg b{transform:scale(1.12) rotate(-5deg)}
+.pbadge{position:absolute;top:.5rem;left:.5rem;z-index:2;font:600 .6rem var(--sans);letter-spacing:.1em;color:#211322;background:linear-gradient(120deg,#f0d49a,#d9b56b);border-radius:999px;padding:.25rem .55rem;box-shadow:0 6px 14px rgba(53,22,63,.18)}
+.pname{display:block;font:1.05rem var(--serif);color:#2b1233;margin:.78rem .3rem .15rem;letter-spacing:-.01em}
+.pdesc{display:block;font-size:.82rem;line-height:1.5;color:rgba(33,19,34,.62);margin:0 .3rem .5rem}
+.pprice{display:inline-block;font:600 .95rem var(--sans);color:var(--juice);margin:0 .3rem}
+
+/* ===== ÜRÜN DETAY PANELİ ===== */
+.pv{position:fixed;inset:0;z-index:115;background:rgba(20,8,26,.5);-webkit-backdrop-filter:blur(12px) saturate(140%);backdrop-filter:blur(12px) saturate(140%);opacity:0;pointer-events:none;transition:opacity .4s var(--ease)}
+.pv.on{opacity:1;pointer-events:auto}
+.ppanel{position:fixed;z-index:120;border-radius:28px;overflow:auto;-webkit-overflow-scrolling:touch;background:linear-gradient(180deg,#fffaf1,#f2e6d1);border:1px solid rgba(217,181,107,.8);box-shadow:0 40px 100px rgba(20,8,26,.55);opacity:0;pointer-events:none;transform:scale(.35);transition:transform .62s var(--spring),opacity .32s var(--ease)}
+.ppanel.on{opacity:1;pointer-events:auto}
+.pbig{position:relative;aspect-ratio:16/11;display:grid;place-items:center;background:radial-gradient(circle at 32% 26%,#fffdf6,#f3e6cb 58%,#e8d6b7);overflow:hidden}
+.pbig:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 76% 82%,rgba(122,42,143,.3),transparent 60%)}
+.pbig b{position:relative;z-index:1;font-size:clamp(4rem,15vw,7rem);line-height:1;filter:drop-shadow(0 18px 26px rgba(53,22,63,.3));animation:pgrow .7s var(--spring)}
+.pclose{position:absolute;top:.6rem;right:.6rem;z-index:3;width:2.4rem;height:2.4rem;border-radius:50%;border:1px solid rgba(53,22,63,.2);background:rgba(255,255,255,.72);color:#35163f;font-size:1.4rem;line-height:1;cursor:pointer;display:grid;place-items:center;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.pbody{padding:1.3rem 1.3rem 1.6rem}
+.ptag{font:600 .64rem var(--sans);letter-spacing:.18em;color:var(--juice);text-transform:uppercase}
+.pbody h3{font:1.6rem var(--serif);color:#2b1233;margin:.35rem 0 .5rem}
+.pbody p{color:rgba(33,19,34,.7);line-height:1.7;font-size:.95rem}
+.prow2{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.8rem;margin-top:1.3rem}
+.pp{font:1.5rem var(--serif);color:var(--juice)}
+.pbtn{display:inline-flex;align-items:center;gap:.5rem;font:600 .9rem var(--sans);text-decoration:none;color:#211322;background:var(--gold);border-radius:999px;padding:.8rem 1.3rem;transition:transform .3s var(--spring),background .3s}
+.pbtn:hover{background:#f0d49a;transform:translateY(-2px)}
+
+/* ===== SOFRA KARTLARI ===== */
+.serve .wrap>h2{max-width:680px}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-top:2rem}
+.card{position:relative;padding:1.4rem 1.2rem;min-height:150px;border-radius:20px;background:linear-gradient(145deg,rgba(255,255,255,.065),rgba(255,255,255,.018));border:1px solid rgba(217,181,107,.18);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .55s var(--spring),border-color .3s,box-shadow .5s}
+.card b{display:block;font:1.22rem var(--serif);color:var(--gold);margin-bottom:.3rem}
+.card small{font-size:.92rem;color:rgba(251,244,232,.65);line-height:1.6}
+.card:hover{transform:translateY(-8px) scale(1.03);border-color:var(--gold);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.card.popped{z-index:95;background:rgba(42,16,56,.96);border-color:var(--gold)!important;box-shadow:0 40px 100px rgba(0,0,0,.65),0 0 0 1.5px rgba(217,181,107,.6)!important}
+.dim{position:fixed;inset:0;z-index:90;background:rgba(10,3,16,.55);-webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%);opacity:0;pointer-events:none;transition:opacity .5s var(--ease)}
+.dim.on{opacity:1;pointer-events:auto}
+
+/* ===== ADIMLAR / SSS / BAYİ / İLETİŞİM ===== */
+.steps-sec{background:linear-gradient(135deg,#2b1235,#1c1023);border-block:1px solid rgba(217,181,107,.1)}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:1.6rem 1.4rem;border-radius:20px;background:rgba(255,255,255,.045);border:1px solid rgba(217,181,107,.16);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .55s var(--spring)}
+.steps li:before{content:counter(s);display:grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--gold);color:#211322;font:1.15rem var(--serif);margin-bottom:.9rem;transition:transform .6s var(--spring)}
+.steps li:hover{transform:translateY(-6px)}
+.steps li:hover:before{transform:scale(1.18) rotate(-8deg)}
+.steps b{display:block;font:1.2rem var(--serif);color:var(--gold);margin-bottom:.3rem}
+.steps span{font-size:.94rem;color:rgba(251,244,232,.7)}
+.faq details{max-width:760px;border-bottom:1px solid rgba(217,181,107,.2);padding:1.1rem 0}
+.faq summary{cursor:pointer;font:1.12rem var(--serif);color:var(--cream);list-style:none;display:flex;justify-content:space-between;gap:1rem;padding:.15rem 0}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";color:var(--gold);font-size:1.5rem;line-height:1;transition:transform .4s var(--spring)}
+.faq details[open] summary:after{content:"–";transform:rotate(180deg)}
+.faq details p{margin-top:.7rem;color:rgba(251,244,232,.68);line-height:1.8}
+.bayi{background:radial-gradient(ellipse at 50% 0,rgba(217,181,107,.16),transparent 60%),linear-gradient(135deg,#492050,#271333);border-block:1px solid rgba(217,181,107,.15);text-align:center;background-size:200% 200%;animation:shift 9s ease-in-out infinite alternate}
+.bayi h2{color:var(--gold)}
+.bayi p{margin-inline:auto;max-width:34rem}
+.bayi .btns{justify-content:center;animation:none}
+.contact{position:relative;overflow:hidden;background:#f5eddf;color:#211322}
+.contact .wrap{position:relative;z-index:1}
+.contact h2{color:#35163f}
+.contact p{color:rgba(33,19,34,.72);line-height:1.85}
+.contact .btns{align-items:center}
+.contact .btn{color:#35163f;background:transparent;border:1px solid rgba(53,22,63,.32);box-shadow:none;text-shadow:none}
+.contact .btn.main{background:#35163f;color:#fff;border-color:#35163f}
+.contact .btn:hover{background:var(--gold);color:#211322;border-color:var(--gold)}
+.contact .btn.main:hover{background:#4a2160;color:#fff;border-color:#4a2160}
+.contact:before,.contact:after{content:"";position:absolute;border-radius:50%;filter:blur(40px);z-index:0;pointer-events:none;animation:blob 7s ease-in-out infinite alternate}
+.contact:before{width:260px;height:260px;left:-60px;top:20%;background:rgba(122,42,143,.35)}
+.contact:after{width:220px;height:220px;right:-40px;bottom:5%;background:rgba(217,181,107,.55);animation-delay:-3s}
+
+/* ===== FOOTER + MAVİ TİK ===== */
+footer{padding:1.35rem 1rem;text-align:center;color:rgba(251,244,232,.48);font-size:.82rem}
+footer.maker{display:flex;align-items:center;justify-content:center;gap:.45rem;flex-wrap:wrap;border-top:1px solid rgba(217,181,107,.1);padding-top:.9rem}
+footer.maker .badge{width:1.1em;height:1.1em;flex:none;color:#3897f0;filter:drop-shadow(0 2px 6px rgba(56,151,240,.5))}
+.maker a{color:var(--gold);text-decoration:none}
+
+/* ===== GİRİŞ / KAYIT ===== */
+.am{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:1rem;background:rgba(10,3,16,.72);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.am.on{display:flex;animation:fade .3s both}
+.am-box{position:relative;width:min(400px,100%);max-height:92svh;overflow:auto;background:#24112d;border:1px solid rgba(217,181,107,.35);border-radius:22px;padding:2rem 1.6rem 1.6rem;box-shadow:0 40px 100px rgba(0,0,0,.65);animation:rise .6s var(--ease) both}
+.am-x{position:absolute;top:.7rem;right:.8rem;width:2.2rem;height:2.2rem;border:0;border-radius:50%;background:transparent;color:var(--cream);font-size:1.6rem;line-height:1;cursor:pointer;opacity:.7}
+.am-x:hover{opacity:1;background:rgba(255,255,255,.1)}
+.am h3{font:1.6rem var(--serif);color:var(--gold);margin-bottom:.3rem}
+.am .sub{font-size:.95rem;opacity:.8;margin-bottom:1.2rem}
+.am label{display:block;font-size:.85rem;opacity:.85;margin:.8rem 0 .3rem}
+.am input{width:100%;padding:.75rem .9rem;border-radius:12px;border:1px solid rgba(243,233,210,.25);background:rgba(255,255,255,.06);color:var(--cream);font:400 1rem var(--sans)}
+.am input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.am .pw{position:relative}
+.am .pw button{position:absolute;right:.4rem;top:50%;transform:translateY(-50%);background:none;border:0;color:var(--gold);font:500 .8rem var(--sans);padding:.4rem .5rem;cursor:pointer}
+.am .go{width:100%;margin-top:1.1rem;padding:.8rem 1rem;border:0;border-radius:999px;background:var(--gold);color:var(--base);font:600 1rem var(--sans);cursor:pointer;transition:transform .3s var(--spring),background .3s}
+.am .go:hover{background:var(--cream);transform:scale(1.02)}
+.am .go[disabled],.am .gg[disabled]{opacity:.6;cursor:wait}
+.am .gg{width:100%;display:flex;align-items:center;justify-content:center;gap:.6rem;padding:.75rem 1rem;border-radius:999px;border:1px solid rgba(251,244,232,.22);background:rgba(255,255,255,.07);color:var(--cream);font:500 1rem var(--sans);cursor:pointer;transition:background .3s}
+.am .gg:hover{background:rgba(255,255,255,.16)}
+.am .gg svg{width:20px;height:20px;flex:none}
+.am .or{display:flex;align-items:center;gap:.7rem;margin:1.1rem 0 .2rem;font-size:.8rem;opacity:.6}
+.am .or:before,.am .or:after{content:"";flex:1;height:1px;background:rgba(243,233,210,.3)}
+.am .lnk{background:none;border:0;color:var(--gold);font:500 .9rem var(--sans);cursor:pointer;padding:.2rem 0;text-decoration:underline;text-underline-offset:3px}
+.am .row{display:flex;justify-content:space-between;gap:1rem;margin-top:.9rem;flex-wrap:wrap}
+.am .msg{margin-top:.9rem;padding:.65rem .8rem;border-radius:12px;font-size:.9rem;display:none}
+.am .msg.err{display:block;background:rgba(216,91,62,.2);border:1px solid rgba(216,91,62,.6)}
+.am .msg.ok{display:block;background:rgba(80,170,110,.18);border:1px solid rgba(80,170,110,.6)}
+.am [data-v]{display:none}
+.am [data-v].on{display:block}
+
+/* ===== HIZLI İLETİŞİM: WHATSAPP + ARA ===== */
+.fab{position:fixed;right:1.1rem;bottom:calc(1.1rem + env(safe-area-inset-bottom,0px));z-index:105;display:flex;flex-direction:column;align-items:flex-end;gap:.7rem}
+.fb{position:relative;display:grid;place-items:center;width:62px;height:62px;border-radius:50%;border:0;text-decoration:none;cursor:pointer;
+  box-shadow:0 16px 34px rgba(10,3,16,.4);transition:transform .35s var(--spring),box-shadow .35s}
+.fb:hover{transform:scale(1.07)}
+.fb svg{width:30px;height:30px;fill:#fff}
+.fb.wa{width:76px;height:76px;background:linear-gradient(150deg,#2ee06f,#1a9c50);box-shadow:0 16px 36px rgba(26,156,80,.45),inset 0 0 0 2px rgba(255,255,255,.35)}
+.fb.wa svg{width:38px;height:38px}
+.fb.wa:before{content:"";position:absolute;inset:-6px;border-radius:50%;border:1.5px solid rgba(46,224,111,.55);animation:pulse 2.4s ease-out infinite}
+.fb.call{background:linear-gradient(150deg,#e0c37f,#c39a45);box-shadow:0 16px 34px rgba(195,154,69,.42),inset 0 0 0 2px rgba(255,255,255,.28)}
+.fb.call svg{width:27px;height:27px;fill:#211322}
+
+/* ===== DOKUNMA EFEKTLERİ ===== */
+.rip{position:fixed;z-index:130;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%) scale(.1);opacity:.9;
+  background:radial-gradient(circle,rgba(217,181,107,.75),rgba(217,181,107,.25) 45%,rgba(217,181,107,0) 72%);animation:rip .72s var(--ease) forwards}
+.is-press{animation:ipress .34s var(--spring)}
+a,button,.pcard,.cat,.card,.steps li,.product dl div{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+
+/* ===== GÖRÜNÜR OLUNCA GELME ===== */
+.rv{opacity:0;transform:translateY(60px) scale(.94);filter:blur(9px);transition:opacity .8s ease var(--d,0ms),transform 1.1s var(--spring) var(--d,0ms),filter .8s ease var(--d,0ms)}
+.rv.in{opacity:1;transform:none;filter:none}
+
+/* ===== KEYFRAMES ===== */
+@keyframes down{from{opacity:0;transform:translateY(-100%)}to{opacity:1;transform:none}}
+@keyframes up{from{opacity:0;transform:translateY(60px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes titleIn{from{opacity:0;transform:translateY(90px) scale(.9);filter:blur(18px);letter-spacing:.1em}to{opacity:1;transform:none;filter:none;letter-spacing:-.055em}}
+@keyframes rise{from{opacity:0;transform:translateY(180px) rotate(-12deg) scale(.7)}to{opacity:1;transform:none}}
+@keyframes float{0%,100%{translate:0 0;rotate:-2deg}50%{translate:0 -26px;rotate:2deg}}
+@keyframes bub{0%{transform:translateY(0) scale(.6);opacity:0}15%{opacity:1}100%{transform:translateY(-110vh) scale(1.1);opacity:0}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes shift{from{background-position:0 0}to{background-position:100% 100%}}
+@keyframes blob{from{transform:translate(0,0) scale(1)}to{transform:translate(50px,-34px) scale(1.3)}}
+@keyframes bxpop{40%{transform:scale(1.18)}}
+@keyframes bxwv{to{transform:translateX(-100px)}}
+@keyframes bxrise{0%{transform:translateY(0);opacity:0}15%{opacity:.8}100%{transform:translateY(-130px);opacity:0}}
+@keyframes pgrow{from{transform:scale(.5) rotate(-12deg)}to{transform:none}}
+@keyframes pulse{0%{transform:scale(.92);opacity:.9}70%{transform:scale(1.22);opacity:0}100%{opacity:0}}
+@keyframes rip{to{transform:translate(-50%,-50%) scale(1);opacity:0}}
+@keyframes ipress{0%{scale:1}35%{scale:.945}100%{scale:1}}
+
+/* ===== TABLET ===== */
+@media (min-width:761px) and (max-width:1024px){
+  .wrap{width:min(100% - 2.5rem,900px)}
+  .hero .wrap{grid-template-columns:1fr .85fr;gap:2rem}
+  h1{font-size:clamp(3rem,6.4vw,4.6rem)}
+  .product .wrap{gap:2.5rem}
+  .cards{grid-template-columns:1fr 1fr}
+  .favs{grid-template-columns:repeat(3,1fr)}
+  .pgrid{grid-template-columns:repeat(3,1fr)}
+  .steps{gap:.8rem}
+  .bx-stage{width:min(70vw,420px)}
+}
+/* ===== TELEFON ===== */
+@media (max-width:760px){
+  :root{--sans:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif}
+  .wrap{width:min(100% - 2rem,560px)}
+  header{background:rgba(23,13,29,.88)}
+  header .wrap{gap:.7rem;padding-block:.7rem}
+  .brand{font-size:1rem}
+  nav{max-width:72%}
+  nav a{font-size:.78rem;padding:.42rem .62rem;margin:0}
+  nav .loginbtn{font-size:.75rem;padding:.4rem .65rem;margin:0}
+  .hero{min-height:auto;padding:8.5rem 0 4.5rem}
+  .hero:after{width:90vw;right:-35%;top:15%}
+  .hero .wrap{grid-template-columns:1fr;gap:1rem;text-align:center}
+  .hero .wrap>div:first-child:before{justify-content:center;width:100%;font-size:.68rem}
+  h1{font-size:clamp(3rem,14vw,5rem)}
+  h1+h1{font-size:1.05rem;letter-spacing:.12em}
+  .lead{margin:1.2rem auto 0;font-size:1rem}
+  .hero .btns{justify-content:center}
+  .stage{width:190px;order:-1;margin:0 auto}
+  .product .wrap{grid-template-columns:1fr;gap:1.8rem}
+  .cards{grid-template-columns:1fr 1fr}
+  .card{padding:1.1rem;min-height:135px}
+  .bx h2{font-size:clamp(2rem,9vw,3rem)}
+  .bx-row{gap:.55rem}
+  .bx-arr{width:44px;height:44px;flex-basis:44px}
+  .bx-buy{font-size:.9rem;padding:.9rem .6rem}
+  .stepbox,.steps{grid-template-columns:1fr}
+  .contact .btns{align-items:stretch;flex-direction:column}
+  .contact .btn{width:100%;text-align:center}
+  .favs{grid-template-columns:1fr 1fr;gap:.7rem}
+  .pgrid{grid-template-columns:1fr 1fr;gap:.7rem}
+  .pimg b{font-size:2.3rem}
+  .pname{font-size:.95rem}
+  .pdesc{font-size:.76rem}
+  .pbadge{font-size:.55rem}
+  .mn .sub2{font-size:.95rem}
+  .fab{right:.85rem;gap:.6rem}
+  .fb{width:54px;height:54px}
+  .fb.wa{width:66px;height:66px}
+  .fb.wa svg{width:33px;height:33px}
+  .fb.call svg{width:23px;height:23px}
+  .bx-toast{bottom:calc(96px + env(safe-area-inset-bottom,0px));font-size:.9rem}
+}
+@media (max-width:400px){
+  nav{max-width:64%}
+  nav a{font-size:.72rem;padding:.35rem .48rem}
+  nav .loginbtn{font-size:.7rem}
+  .cards{gap:.65rem}
+  .card b{font-size:1.05rem}
+  .favs,.pgrid{gap:.6rem}
+  .pcard{padding:.6rem .6rem .85rem}
+  .pdesc{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  .rv{opacity:1!important;transform:none!important;filter:none!important}
+  .bub,.fab .fb.wa:before{display:none}
+  .prog{display:none}
+  .rip{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="prog"></div>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#">Hekim Lokman</a>
+    <nav>
+      <a href="#urun">Ürün</a>
+      <a href="#menu">Menü</a>
+      <a href="#yaninda">Yanına</a>
+      <a href="#nasil">Sipariş</a>
+      <a href="#sss">SSS</a>
+      <a href="#iletişim">İletişim</a>
+      <button type="button" class="loginbtn" id="loginBtn">Giriş yap</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <i class="bub" style="--s:46px;--l:8%;--t:11s;--dl:0s"></i><i class="bub" style="--s:22px;--l:22%;--t:8s;--dl:2s"></i><i class="bub" style="--s:64px;--l:38%;--t:14s;--dl:4s"></i><i class="bub" style="--s:30px;--l:58%;--t:9s;--dl:1s"></i><i class="bub" style="--s:52px;--l:76%;--t:12s;--dl:3s"></i><i class="bub" style="--s:18px;--l:90%;--t:7s;--dl:5s"></i>
+  <div class="wrap">
+    <div>
+      <h1>ŞALGAMIN KARAKTERİ</h1>
+      <h1>DOĞAL  •  FERAH  •  NEFİS</h1>
+      <p class="lead">Hekim Lokman Şalgam Suyu. Kendine has rengi ve karakterli lezzetiyle sofranın yanında. Döner, dürüm ve tatlı menüsü de hazır.</p>
+      <div class="btns">
+        <a class="btn main" href="#siparis">Sipariş ver</a>
+        <a class="btn" href="#menu">Menüyü gör</a>
+      </div>
+    </div>
+
+    <div class="stage"><svg class="bottle" viewBox="0 0 200 510" role="img" aria-label="Hekim Lokman şalgam suyu şişesi">
+      <defs>
+        <linearGradient id="juice" x1="0" x2="1">
+          <stop offset="0" stop-color="#5a1a78"/><stop offset=".5" stop-color="#8a34a3"/><stop offset="1" stop-color="#4b1768"/>
+        </linearGradient>
+        <clipPath id="glass"><path id="shape" d="M86 44V120C86 160 40 170 40 220V470Q40 492 62 492H138Q160 492 160 470V220C160 170 114 160 114 120V44Z"/></clipPath>
+      </defs>
+      <rect x="82" y="10" width="36" height="34" rx="5" fill="#5a1a78"/>
+      <rect x="82" y="10" width="36" height="6" rx="3" fill="#7a2a8f"/>
+      <use href="#shape" fill="#2a1038" stroke="#d9b56b" stroke-opacity=".35"/>
+      <g clip-path="url(#glass)">
+        <rect x="30" y="112" width="140" height="390" fill="url(#juice)"/>
+        <rect x="40" y="270" width="120" height="150" fill="#150a1d"/>
+        <rect x="40" y="270" width="120" height="150" fill="none" stroke="#d9b56b" stroke-width="2"/>
+        <path d="M82 306L86 289L93 299L100 285L107 299L114 289L118 306Z" fill="#d9b56b"/>
+        <rect x="82" y="306" width="36" height="4" fill="#d9b56b"/>
+        <text x="100" y="332" text-anchor="middle" font-family="Young Serif,Georgia,serif" font-size="12.5" fill="#d9b56b" textLength="102" lengthAdjust="spacingAndGlyphs">HEKİM LOKMAN</text>
+        <text x="100" y="352" text-anchor="middle" font-family="Outfit,sans-serif" font-size="14" fill="#fbf4e8">Şalgam Suyu</text>
+        <text x="100" y="368" text-anchor="middle" font-family="Outfit,sans-serif" font-size="9" letter-spacing="2" fill="#d9b56b">ACILI</text>
+        <circle cx="92" cy="395" r="9" fill="#8a34a3"/><circle cx="110" cy="397" r="8" fill="#a24bb8"/>
+        <path d="M92 386q-4-9 2-12M110 389q2-9 8-10" stroke="#7bbf5a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <g fill="#fff" fill-opacity=".35">
+          <circle cx="58" cy="150" r="1.8"/><circle cx="144" cy="190" r="2"/><circle cx="66" cy="235" r="1.5"/>
+          <circle cx="140" cy="440" r="1.8"/><circle cx="56" cy="455" r="2"/><circle cx="125" cy="255" r="1.4"/>
+        </g>
+        <path d="M54 210V460" stroke="#fff" stroke-opacity=".16" stroke-width="7" stroke-linecap="round"/>
+      </g>
+    </svg></div>
+  </div>
+</div>
+
+<div class="band" aria-hidden="true"><div class="track"><p>LEZZETİN ZİRVESİ <span>✦</span> DOĞAL <span>✦</span> FERAH <span>✦</span> NEFİS <span>✦</span> LEZZETİN ZİRVESİ <span>✦</span> DOĞAL <span>✦</span> FERAH <span>✦</span> NEFİS <span>✦</span> </p><p>LEZZETİN ZİRVESİ <span>✦</span> DOĞAL <span>✦</span> FERAH <span>✦</span> NEFİS <span>✦</span> LEZZETİN ZİRVESİ <span>✦</span> DOĞAL <span>✦</span> FERAH <span>✦</span> NEFİS <span>✦</span> </p></div></div>
+
+<section class="product" id="urun">
+  <div class="wrap">
+    <div>
+      <p class="kick">HEKİM LOKMAN · ÜRÜNÜMÜZ</p>
+      <h2>Acılı şalgam suyu</h2>
+      <p>Mor şalgamın kendine has ekşi tadı ve acı sevenlere özel karakteriyle sofralara eşlik eder.</p>
+    </div>
+    <dl>
+      <div><dt>Doğal ve lezzetli</dt><dd>Etiketindeki söz bu: şalgamın kendi tadı öne çıkıyor.</dd></div>
+      <div><dt>Acılı</dt><dd>Acı sevenler için, tadı baskılamadan.</dd></div>
+      <div><dt>Soğuk servis</dt><dd>Buzlu bardakta ya da buz gibi şişeden.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="bx" id="boylar" aria-label="Şalgam boyları">
+  <div class="wrap">
+    <div class="bx-top"><button type="button" class="bx-cart" id="bxCart">WhatsApp’a gönder · Sepet(<span id="bxCc">0</span>)</button></div>
+    <h2><span class="o">Şalgam o kadar iyi ki</span><span>kebap kıskanır</span></h2>
+
+    <div class="bx-meta"><span id="bxMl">5 LİTRE</span><i></i><span id="bxMr">BÜYÜK BOY</span></div>
+    <div class="bx-name" id="bxNm">Büyük boy</div>
+
+    <div class="bx-stage" id="bxStage">
+      <div class="bx-ring"></div>
+      <div class="bx-ghost" id="bxGh">5L</div>
+      <div class="bx-bw" id="bxBw"><div class="bx-bt" id="bxBt">
+        <svg viewBox="0 0 200 300" role="img" aria-label="Hekim Lokman acılı şalgam suyu şişesi">
+          <defs>
+            <clipPath id="bxcp"><path d="M60 60Q60 52 84 52H116Q140 52 140 60L152 90Q160 110 160 140V270Q160 290 140 290H60Q40 290 40 270V140Q40 110 48 90Z"/></clipPath>
+            <linearGradient id="bxlq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a3318f"/><stop offset="1" stop-color="#4b1768"/></linearGradient>
+          </defs>
+          <rect x="78" y="4" width="44" height="26" rx="6" fill="#d9b56b"/>
+          <rect x="84" y="28" width="32" height="26" fill="#d9c9e8" opacity=".55"/>
+          <path d="M60 60Q60 52 84 52H116Q140 52 140 60L152 90Q160 110 160 140V270Q160 290 140 290H60Q40 290 40 270V140Q40 110 48 90Z" fill="#e9dcf5" opacity=".35"/>
+          <g clip-path="url(#bxcp)">
+            <rect x="30" y="100" width="150" height="200" fill="url(#bxlq)"/>
+            <g class="bx-w2" opacity=".5"><path transform="translate(-60 96)" d="M0 0Q25 -10 50 0T100 0T150 0T200 0T250 0T300 0V30H0Z" fill="#c25ab0"/></g>
+            <g class="bx-w1"><path transform="translate(-60 102)" d="M0 0Q25 -10 50 0T100 0T150 0T200 0T250 0T300 0V30H0Z" fill="url(#bxlq)"/></g>
+            <circle class="bx-b" cx="70" cy="270" r="4" fill="#fff" style="animation-delay:0s"/>
+            <circle class="bx-b" cx="110" cy="280" r="3" fill="#fff" style="animation-delay:1.3s"/>
+            <circle class="bx-b" cx="135" cy="265" r="5" fill="#fff" style="animation-delay:2.4s"/>
+            <circle class="bx-b" cx="90" cy="285" r="2.5" fill="#fff" style="animation-delay:3.1s"/>
+          </g>
+          <rect x="52" y="150" width="96" height="96" rx="10" fill="#fbf4e8"/>
+          <text x="100" y="176" text-anchor="middle" font-family="Young Serif,Georgia,serif" font-size="13" fill="#170d1d" textLength="80" lengthAdjust="spacingAndGlyphs">HEKİM LOKMAN</text>
+          <text x="100" y="220" text-anchor="middle" font-family="Young Serif,Georgia,serif" font-size="38" fill="#78358b" id="bxLb">5 L</text>
+          <text x="100" y="238" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="500" font-size="8.5" fill="#170d1d">ACILI ŞALGAM SUYU</text>
+          <path d="M52 100Q46 140 50 250" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".35"/>
+        </svg>
+      </div></div>
+    </div>
+
+    <div class="bx-row">
+      <button type="button" class="bx-arr bx-a1" id="bxPv" aria-label="Önceki boy">←</button>
+      <button type="button" class="bx-buy" id="bxBuy">Sepete ekle <em>|</em> <span id="bxPr">200</span> TL</button>
+      <button type="button" class="bx-arr bx-a2" id="bxNx" aria-label="Sonraki boy">→</button>
+    </div>
+    <div class="bx-note" id="bxNt">Kalabalık sofralar ve aile günleri için.</div>
+    <div class="bx-dots" id="bxDots"></div>
+  </div>
+  <div class="bx-toast" id="bxToast" role="status"></div>
+</section>
+
+<section class="mn" id="menu">
+  <div class="wrap">
+    <p class="kick">HEKİM LOKMAN · MENÜ</p>
+    <h2>Favori ürünler</h2>
+    <p class="sub2">En çok sevilenler. Bir ürüne dokun: kart büyür, görsel öne çıkar ve tüm detaylar açılır.</p>
+    <div class="favs" id="favGrid"></div>
+
+    <h2 style="margin-top:3rem">Kategoriler</h2>
+    <p class="sub2">Bir kategoriye dokun, o kategorideki ürünler açılsın.</p>
+    <div class="cats" id="catBar" role="tablist" aria-label="Kategoriler"></div>
+    <div class="pgrid" id="menuGrid" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="serve" id="yaninda">
+  <div class="wrap">
+    <h2>Sofrada yanına ne gider?</h2>
+    <p>Adana kebap, lahmacun, kuru fasulye ve pilav yanında şalgam suyu en çok yakıştığı yerde. Yağlı yemeğin ardından ağzı toparlar.</p>
+    <div class="cards">
+      <div class="card"><b>Adana kebap</b><small>Acı acıyı keser, ağız ferahlar.</small></div>
+      <div class="card"><b>Lahmacun</b><small>Sıcak sıcak, yanında buz gibi bir bardak.</small></div>
+      <div class="card"><b>Kuru fasulye</b><small>Pilavla birlikte klasik üçlü.</small></div>
+      <div class="card"><b>Pilav</b><small>Sade ya da yanında ne varsa, hep yakışır.</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="steps-sec" id="nasil">
+  <div class="wrap">
+    <h2>Nasıl sipariş verilir?</h2>
+    <ol class="steps">
+      <li><b>Bize yaz</b><span>WhatsApp’tan mesaj at ya da telefonda ara.</span></li>
+      <li><b>Adedini söyle</b><span>Kaç şişe istediğini ve adresini ilet.</span></li>
+      <li><b>Buz gibi iç</b><span>Siparişin gelince soğuk servis et, tadını çıkar.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="faq" id="sss">
+  <div class="wrap">
+    <h2>Sık sorulanlar</h2>
+    <details><summary>Nasıl sipariş verebilirim?</summary><p>WhatsApp’tan ya da telefonla bize yazman yeterli. Menüdeki ürünlere dokunup doğrudan sipariş mesajı da gönderebilirsin.</p></details>
+    <details><summary>Nasıl servis edilir?</summary><p>Buz gibi soğuk, buzlu bardakta ya da doğrudan şişeden içilir.</p></details>
+    <details><summary>Yanında ne gider?</summary><p>Adana kebap, lahmacun, kuru fasulye ve pilav en çok yakışanlar.</p></details>
+    <details><summary>Bayilik almak istiyorum, ne yapmalıyım?</summary><p>WhatsApp’tan bize yaz, seninle iletişime geçelim.</p></details>
+  </div>
+</section>
+
+<section class="bayi">
+  <div class="wrap">
+    <h2>Bayimiz ol</h2>
+    <p>Hekim Lokman’ı kendi bölgende satmak ister misin? Bize yaz, konuşalım.</p>
+    <div class="btns" style="animation:none">
+      <a class="btn main" href="https://wa.me/905538127301" target="_blank" rel="noopener">WhatsApp’tan yaz</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="siparis">
+  <div class="wrap">
+    <h2>Sipariş ve sorular</h2>
+    <p>Sipariş vermek ya da bayilik sormak için bize yaz.</p>
+    <div class="btns" style="animation:none">
+      <a class="btn main" href="https://wa.me/905538127301" target="_blank" rel="noopener">WhatsApp’tan iletişim kur</a>
+      <a class="btn" href="tel:+905538127301">Telefonla ara</a>
+      <a class="btn" href="https://www.instagram.com/hekimsalgam" target="_blank" rel="noopener">Instagram’dan yaz</a>
+      <a class="btn" href="mailto:hekimsalgam@gmail.com">E-posta gönder</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Hekim Lokman. Tüm hakları saklıdır.</footer>
+
+<footer class="maker" id="iletişim">© YAPIMCI: YUSUF BİNGÖL
+  <svg class="badge" viewBox="0 0 24 24" role="img" aria-label="Onaylı hesap"><path fill="currentColor" d="M12 1.5l2.6 1.9 3.2-.3 1 3.1 2.7 1.8-1.2 3 1.2 3-2.7 1.8-1 3.1-3.2-.3L12 22.5l-2.6-1.9-3.2.3-1-3.1L2.5 16l1.2-3-1.2-3 2.7-1.8 1-3.1 3.2.3L12 1.5z"/><path fill="#f5eddf" d="M10.8 15.6l-2.9-2.9 1.2-1.2 1.7 1.7 4.1-4.1 1.2 1.2-5.3 5.3z"/></svg>
+</footer>
+
+<nav class="fab" aria-label="Hızlı iletişim">
+  <a class="fb call" href="tel:+905538127301" aria-label="Telefonla ara" title="Telefonla ara">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1.1l-2.3 2.2z"/></svg>
+  </a>
+  <a class="fb wa" href="https://wa.me/905538127301" target="_blank" rel="noopener" aria-label="WhatsApp ile yaz" title="WhatsApp ile yaz">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a9.9 9.9 0 00-8.5 15L2 22l5.1-1.4A9.9 9.9 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1112 20zm4.5-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 01-3.2-2.8c-.1-.2 0-.4.1-.5l.6-.7c.1-.2.1-.3 0-.5l-.7-1.6c-.1-.3-.3-.3-.5-.3h-.5c-.2 0-.5.1-.7.4-.3.3-.9 1-.9 2.3 0 1.3 1 2.6 1.1 2.8.2.2 1.9 3 4.7 4 1.7.6 2.3.6 3.1.5.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1-.1-.2-.2-.2-.4-.3z"/></svg>
+  </a>
+</nav>
+<div class="am" id="am" role="dialog" aria-modal="true" aria-labelledby="amT">
+  <div class="am-box">
+    <button type="button" class="am-x" id="amX" aria-label="Kapat">&times;</button>
+
+    <div data-v="login">
+      <h3 id="amT">Giriş yap</h3><p class="sub">Hesabınla devam et.</p>
+      <button type="button" class="gg" data-google><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.7c4.3-4 6.9-9.9 6.9-17.1z"/><path fill="#FBBC05" d="M10.5 28.7c-.5-1.4-.8-3-.8-4.7s.3-3.2.8-4.7l-7.9-6.1C.9 16.4 0 20.1 0 24s.9 7.6 2.6 10.8l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.7c-2.1 1.4-4.8 2.3-8.5 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/></svg>Google ile devam et</button>
+      <div class="or">veya e-posta ile</div>
+      <label for="lE">E-posta</label><input id="lE" type="email" autocomplete="email" inputmode="email">
+      <label for="lP">Şifre</label><div class="pw"><input id="lP" type="password" autocomplete="current-password"><button type="button" data-eye>Göster</button></div>
+      <button type="button" class="go" id="lGo">Giriş yap</button>
+      <div class="row"><button type="button" class="lnk" data-go="reset">Şifremi unuttum</button><button type="button" class="lnk" data-go="register">Hesabın yok mu? Kayıt ol</button></div>
+      <div class="msg" data-msg></div>
+    </div>
+
+    <div data-v="register">
+      <h3>Kayıt ol</h3><p class="sub">Hesap oluştur, hemen başla.</p>
+      <button type="button" class="gg" data-google><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.7c4.3-4 6.9-9.9 6.9-17.1z"/><path fill="#FBBC05" d="M10.5 28.7c-.5-1.4-.8-3-.8-4.7s.3-3.2.8-4.7l-7.9-6.1C.9 16.4 0 20.1 0 24s.9 7.6 2.6 10.8l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.7c-2.1 1.4-4.8 2.3-8.5 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/></svg>Google ile devam et</button>
+      <div class="or">veya e-posta ile kayıt ol</div>
+      <label for="rN">Ad (isteğe bağlı)</label><input id="rN" type="text" autocomplete="given-name">
+      <label for="rE">E-posta</label><input id="rE" type="email" autocomplete="email" inputmode="email">
+      <label for="rP">Şifre (en az 6 karakter)</label><div class="pw"><input id="rP" type="password" autocomplete="new-password"><button type="button" data-eye>Göster</button></div>
+      <button type="button" class="go" id="rGo">Kayıt ol</button>
+      <div class="row"><button type="button" class="lnk" data-go="login">Zaten hesabın var mı? Giriş yap</button></div>
+      <div class="msg" data-msg></div>
+    </div>
+
+    <div data-v="reset">
+      <h3>Şifremi unuttum</h3><p class="sub">E-postanı yaz, sana şifre sıfırlama bağlantısı gönderelim.</p>
+      <label for="fE">E-posta</label><input id="fE" type="email" autocomplete="email" inputmode="email">
+      <button type="button" class="go" id="fGo">Sıfırlama e-postası gönder</button>
+      <div class="row"><button type="button" class="lnk" data-go="login">Girişe dön</button></div>
+      <div class="msg" data-msg></div>
+    </div>
+
+    <div data-v="newpass">
+      <h3>Yeni şifre belirle</h3><p class="sub" id="npSub">Yeni şifreni yaz.</p>
+      <label for="nP">Yeni şifre (en az 6 karakter)</label><div class="pw"><input id="nP" type="password" autocomplete="new-password"><button type="button" data-eye>Göster</button></div>
+      <button type="button" class="go" id="nGo">Şifreyi değiştir</button>
+      <div class="msg" data-msg></div>
+    </div>
+
+    <div data-v="account">
+      <h3 id="acName">Hesabım</h3><p class="sub" id="acMail"></p>
+      <button type="button" class="go" id="outGo">Çıkış yap</button>
+      <div class="msg" data-msg></div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ===== Kaydırma, görünür olunca gelme, sofra kartı büyütme ===== */
+(function(){
+  var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var hd=document.querySelector('header'),pg=document.querySelector('.prog'),st=document.querySelector('.stage');
+  if(!rm&&'IntersectionObserver' in window){
+    var els=document.querySelectorAll('section h2,section>div>p,.card,.steps li,.faq details,.product dl>div,.pcard,.favs,.cats,.pgrid,.mn .sub2');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(el){
+      var i=Array.prototype.indexOf.call(el.parentElement.children,el);
+      el.style.setProperty('--d',(Math.min(i,5)*80)+'ms');
+      el.classList.add('rv');io.observe(el);
+    });
+  }
+  var ty=0,tx=0,ry=0,rx=0,cy=0,cry=0,crx=0,ticking=false;
+  function frame(){
+    var y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+    if(pg)pg.style.transform='scaleX('+(h>0?y/h:0)+')';
+    if(hd)hd.classList.toggle('scrolled',y>30);
+    ty=Math.min(y,innerHeight)*.3;
+    cy+=(ty-cy)*.12;cry+=(ry-cry)*.1;crx+=(rx-crx)*.1;
+    if(st&&!rm)st.style.transform='translate3d(0,'+cy.toFixed(1)+'px,0) rotateX('+crx.toFixed(2)+'deg) rotateY('+cry.toFixed(2)+'deg) rotateZ('+(cy*.06).toFixed(2)+'deg)';
+    if(Math.abs(ty-cy)>.1||Math.abs(ry-cry)>.05||Math.abs(rx-crx)>.05){requestAnimationFrame(frame)}else{ticking=false}
+  }
+  function kick(){if(!ticking){ticking=true;requestAnimationFrame(frame)}}
+  addEventListener('scroll',kick,{passive:true});
+  addEventListener('resize',kick);
+  if(!rm){
+    addEventListener('pointermove',function(e){
+      if(e.pointerType==='touch')return;
+      ry=(e.clientX/innerWidth-.5)*30;rx=(e.clientY/innerHeight-.5)*-22;kick();
+    },{passive:true});
+  }
+  var dim=document.createElement('div');dim.className='dim';document.body.appendChild(dim);
+  var cur=null;
+  function openPop(el){
+    if(cur)closePop();
+    var r=el.getBoundingClientRect();
+    var k=Math.max(1.12,Math.min(1.55,innerWidth*.88/r.width,innerHeight*.65/r.height));
+    var dx=innerWidth/2-(r.left+r.width/2),dy=innerHeight/2-(r.top+r.height/2);
+    el.classList.add('popped');
+    el.style.transform='translate('+dx.toFixed(1)+'px,'+dy.toFixed(1)+'px) scale('+k.toFixed(3)+')';
+    el.style.transition='transform .6s cubic-bezier(.34,1.56,.64,1),box-shadow .4s';
+    dim.classList.add('on');document.documentElement.style.overflow='hidden';cur=el;
+  }
+  function closePop(){
+    if(!cur)return;var el=cur;cur=null;
+    el.style.transform='';dim.classList.remove('on');document.documentElement.style.overflow='';
+    setTimeout(function(){el.classList.remove('popped');el.style.transition=''},650);
+  }
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('.card,.steps li,.product dl>div');
+    if(t){t===cur?closePop():openPop(t)}
+    else if(cur)closePop();
+  });
+  addEventListener('keydown',function(e){if(e.key==='Escape')closePop()});
+  kick();
+})();
+</script>
+
+<script>
+/* ===== Boy seçici + sepet (5 L / 2,5 L / 1 L) ===== */
+(function(){
+  var D=[
+    {n:'Büyük boy',u:'BÜYÜK BOY',l:'5 LİTRE',k:'5 L',g:'5L',w:'5 litre',p:200,s:1,c:'#d9b56b',t:'Kalabalık sofralar ve aile günleri için.'},
+    {n:'Orta boy',u:'ORTA BOY',l:'2,5 LİTRE',k:'2,5 L',g:'2,5L',w:'2,5 litre',p:100,s:.8,c:'#e0502f',t:'Haftalık evin şalgamı, ideal boy.'},
+    {n:'Küçük boy',u:'KÜÇÜK BOY',l:'1 LİTRE',k:'1 L',g:'1L',w:'1 litre',p:75,s:.62,c:'#b565d8',t:'Denemek ya da yanına almak için.'}
+  ];
+  var WA='905538127301';
+  function $(id){return document.getElementById(id)}
+  var RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var cur=0,busy=false,shown=D[0].p,qty=[0,0,0],tt;
+  var sec=$('boylar'),bw=$('bxBw'),bt=$('bxBt'),st=$('bxStage');
+  $('bxDots').innerHTML=D.map(function(d,i){return '<button type="button" style="--k:'+d.c+'" aria-label="'+d.n+'" data-i="'+i+'"></button>'}).join('');
+  var dots=[].slice.call(document.querySelectorAll('#bxDots button'));
+  function paint(){
+    var d=D[cur];
+    sec.style.setProperty('--c',d.c);
+    bt.style.setProperty('--s',d.s);
+    $('bxLb').textContent=d.k;$('bxGh').textContent=d.g;$('bxMl').textContent=d.l;$('bxMr').textContent=d.u;
+    $('bxNm').textContent=d.n;$('bxNt').textContent=d.t;
+    dots.forEach(function(b,i){b.classList.toggle('on',i===cur)});
+  }
+  function count(to){
+    var from=shown,t0=performance.now(),dur=RM?1:700;
+    (function f(t){var k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);shown=Math.round(from+(to-from)*e);$('bxPr').textContent=shown;if(k<1)requestAnimationFrame(f)})(t0);
+  }
+  async function go(i,dir){
+    if(busy||i===cur)return;busy=true;
+    var X=dir*130,R=dir*16,m=RM?0:1;
+    count(D[i].p);
+    await bw.animate([{transform:'translateX(0) rotate(0)',opacity:1},{transform:'translateX('+(-X)+'px) rotate('+(-R)+'deg)',opacity:0}],{duration:360*m,easing:'cubic-bezier(.5,0,.9,.4)',fill:'forwards'}).finished;
+    cur=i;paint();
+    await bw.animate([{transform:'translateX('+X+'px) rotate('+R+'deg)',opacity:0},{transform:'translateX(0) rotate(0)',opacity:1}],{duration:700*m,easing:'cubic-bezier(.34,1.56,.64,1)',fill:'both'}).finished;
+    bw.getAnimations().forEach(function(a){a.cancel()});busy=false;
+  }
+  function next(){go((cur+1)%D.length,1)}
+  function prev(){go((cur+D.length-1)%D.length,-1)}
+  $('bxNx').onclick=next;$('bxPv').onclick=prev;
+  dots.forEach(function(b){b.onclick=function(){var i=+b.dataset.i;go(i,i>cur?1:-1)}});
+  var sx=null;
+  st.addEventListener('pointerdown',function(e){sx=e.clientX});
+  st.addEventListener('pointermove',function(e){if(sx===null||busy)return;var dx=e.clientX-sx;bw.style.transform='translateX('+(dx*.5)+'px) rotate('+(dx*.06)+'deg)'});
+  function end(e){
+    if(sx===null)return;var dx=e.clientX-sx;sx=null;
+    if(Math.abs(dx)>50){bw.style.transform='';dx<0?next():prev()}
+    else{bw.animate([{transform:bw.style.transform||'none'},{transform:'none'}],{duration:450,easing:'cubic-bezier(.34,1.56,.64,1)'});bw.style.transform=''}
+  }
+  st.addEventListener('pointerup',end);st.addEventListener('pointercancel',end);st.addEventListener('pointerleave',end);
+  function toast(msg){var t=$('bxToast');t.textContent=msg;t.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){t.classList.remove('show')},2400)}
+  function total(){return qty.reduce(function(a,q,i){return a+q*D[i].p},0)}
+  $('bxBuy').onclick=function(){
+    qty[cur]++;
+    $('bxCc').textContent=qty.reduce(function(a,b){return a+b},0);
+    var b=$('bxCart');b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');
+    bt.animate([{transform:'scale('+D[cur].s+') translateY(0)'},{transform:'scale('+D[cur].s+') translateY(-22px) rotate(-4deg)'},{transform:'scale('+D[cur].s+') translateY(0)'}],{duration:520,easing:'cubic-bezier(.34,1.56,.64,1)'});
+    toast(D[cur].w+' şalgam sepete eklendi');
+  };
+  $('bxCart').onclick=function(){
+    if(!total()){toast('Sepetin boş, önce bir boy ekle');return}
+    var lines=D.map(function(d,i){return qty[i]?('- '+d.w+' x'+qty[i]+' = '+(qty[i]*d.p)+' TL'):''}).filter(Boolean);
+    var msg='Merhaba, Hekim Lokman şalgam sipariş vermek istiyorum:\n'+lines.join('\n')+'\nToplam: '+total()+' TL';
+    window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');
+  };
+  paint();$('bxPr').textContent=D[0].p;
+})();
+</script>
+
+<script>
+/* ===== Menü: favori ürünler, kategoriler, büyüyen ürün kartı ===== */
+(function(){
+  var WA='905538127301';
+  var RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var CATS=[
+    {id:'doner',n:'Dönerler',i:'🥙'},
+    {id:'durun',n:'Döner Dürüm',i:'🌯'},
+    {id:'sandvic',n:'Sandviç Menü',i:'🥪'},
+    {id:'mesrubat',n:'Meşrubatlar',i:'🥤'},
+    {id:'yan',n:'Yan Ürünler',i:'🍚'},
+    {id:'cips',n:'Cips',i:'🍟'},
+    {id:'tatli',n:'Tatlılar',i:'🍮'},
+    {id:'extra',n:'Extralar',i:'🌶️'}
+  ];
+  var P=[
+    {n:'Adana Döner',c:'doner',i:'🥙',p:180,d:'Acılı, bol baharatlı, ince açılmış döner. Yanında şalgamla.',f:1,b:'En sevilen'},
+    {n:'İskender Döner',c:'doner',i:'🍽️',p:250,d:'Tereyağlı sos, pilav ve yoğurtla servis edilir.',f:1,b:'Favori'},
+    {n:'Tavuk Döner',c:'doner',i:'🍗',p:150,d:'Yumuşak tavuk eti, hafif baharat, bol yeşillik.'},
+    {n:'Kuzu Döner',c:'doner',i:'🥩',p:220,d:'Kuzu etinin kendi yağıyla, sade ve doyurucu.'},
+    {n:'Adana Dürüm',c:'durun',i:'🌯',p:120,d:'Lavaşa sarılı acılı Adana, soğan ve maydanoz.',f:1,b:'Favori'},
+    {n:'Tavuk Dürüm',c:'durun',i:'🌯',p:100,d:'Tavuk döner, domates ve yeşillik, ince lavaşta.'},
+    {n:'Kaşarlı Dürüm',c:'durun',i:'🧀',p:130,d:'Eriyen kaşar, döner ve tereyağı bir arada.'},
+    {n:'Döner Sandviç',c:'sandvic',i:'🥪',p:90,d:'Sıcak ekmek arası döner, turşu ve özel sos.',f:1},
+    {n:'Tavuk Sandviç',c:'sandvic',i:'🥪',p:80,d:'Hafif ve doyurucu, ayranla çok iyi gider.'},
+    {n:'Köfte Sandviç',c:'sandvic',i:'🍔',p:95,d:'Izgara köfte, domates, yeşillik ve sos.'},
+    {n:'Şalgam Suyu 1 L',c:'mesrubat',i:'🫙',p:75,d:'Acılı, buz gibi. Hekim Lokman imzası.',f:1,b:'İmza'},
+    {n:'Ayran',c:'mesrubat',i:'🥛',p:25,d:'Bol köpüklü, ev ayranı.'},
+    {n:'Kola',c:'mesrubat',i:'🥤',p:40,d:'Kutu ya da şişe, soğuk servis.'},
+    {n:'Su',c:'mesrubat',i:'💧',p:15,d:'Soğuk şişe su.'},
+    {n:'Limonata',c:'mesrubat',i:'🍋',p:45,d:'Taze sıkılmış, ferah.'},
+    {n:'Pilav',c:'yan',i:'🍚',p:40,d:'Tereyağlı, tane tane.'},
+    {n:'Bulgur Pilavı',c:'yan',i:'🌾',p:35,d:'Domatesli, naneli.'},
+    {n:'Ezme',c:'yan',i:'🍅',p:30,d:'Acılı ve taze.'},
+    {n:'Soğan Salatası',c:'yan',i:'🧅',p:20,d:'Sumaklı, maydanozlu.'},
+    {n:'Patates Cipsi',c:'cips',i:'🍟',p:45,d:'El kesimi, çıtır çıtır.',f:1},
+    {n:'Baharatlı Cips',c:'cips',i:'🌶️',p:50,d:'Acı sevenler için ekstra baharatlı.'},
+    {n:'Künefe',c:'tatli',i:'🍮',p:120,d:'Sıcak, peynirli, antep fıstıklı.',f:1,b:'Favori'},
+    {n:'Baklava',c:'tatli',i:'🍯',p:100,d:'Fıstıklı, ev yapımı.'},
+    {n:'Sütlaç',c:'tatli',i:'🍚',p:60,d:'Fırında, tarçınlı.'},
+    {n:'Acı Biber',c:'extra',i:'🌶️',p:10,d:'Turşu acı biber, şalgamın yanına.'},
+    {n:'Turşu',c:'extra',i:'🥒',p:20,d:'Karışık turşu.'},
+    {n:'Lavaş',c:'extra',i:'🫓',p:15,d:'Sıcak lavaş.'},
+    {n:'Ekstra Et',c:'extra',i:'🥩',p:60,d:'Porsiyona ekstra döner.'}
+  ];
+  var bar=document.getElementById('catBar'),grid=document.getElementById('menuGrid'),fav=document.getElementById('favGrid');
+  if(!bar||!grid||!fav)return;
+  function catName(id){for(var i=0;i<CATS.length;i++)if(CATS[i].id===id)return CATS[i].n;return 'Menü'}
+
+  var pv=document.createElement('div');pv.className='pv';
+  var panel=document.createElement('div');panel.className='ppanel';
+  document.body.appendChild(pv);document.body.appendChild(panel);
+  var open=false;
+
+  function card(p){
+    var b=document.createElement('button');
+    b.type='button';b.className='pcard';
+    b.innerHTML='<span class="pimg"><b>'+p.i+'</b>'+(p.b?'<span class="pbadge">'+p.b+'</span>':'')+'</span>'+
+      '<span class="pname">'+p.n+'</span><span class="pdesc">'+p.d+'</span><span class="pprice">'+p.p+' TL</span>';
+    b.addEventListener('click',function(e){e.stopPropagation();openProduct(p,b)});
+    return b;
+  }
+
+  function render(id){
+    grid.innerHTML='';
+    P.filter(function(p){return p.c===id}).forEach(function(p){grid.appendChild(card(p))});
+    if(!RM&&grid.animate)grid.animate([{opacity:0,transform:'translateY(16px) scale(.985)'},{opacity:1,transform:'none'}],{duration:460,easing:'cubic-bezier(.22,1,.36,1)'});
+  }
+  function showCat(id,btn,scroll){
+    Array.prototype.forEach.call(bar.children,function(c){c.classList.toggle('on',c===btn)});
+    render(id);
+    if(scroll){
+      var top=grid.getBoundingClientRect().top+scrollY-80;
+      if(grid.getBoundingClientRect().top<80||grid.getBoundingClientRect().top>innerHeight*.7){
+        scrollTo({top:top,behavior:RM?'auto':'smooth'});
+      }
+    }
+  }
+
+  CATS.forEach(function(c){
+    var b=document.createElement('button');
+    b.type='button';b.className='cat';b.dataset.id=c.id;b.setAttribute('role','tab');
+    b.innerHTML='<i>'+c.i+'</i>'+c.n;
+    b.addEventListener('click',function(){showCat(c.id,b,true)});
+    bar.appendChild(b);
+  });
+  P.filter(function(p){return p.f}).forEach(function(p){fav.appendChild(card(p))});
+
+  function openProduct(p,src){
+    if(open)return;
+    open=true;
+    var msg='Merhaba, Hekim Lokman: '+p.n+' ('+p.p+' TL) sipariş vermek istiyorum.';
+    panel.innerHTML=
+      '<div class="pbig"><b>'+p.i+'</b>'+
+      '<button type="button" class="pclose" aria-label="Kapat">&times;</button></div>'+
+      '<div class="pbody"><span class="ptag">'+catName(p.c)+'</span><h3>'+p.n+'</h3><p>'+p.d+'</p>'+
+      '<div class="prow2"><span class="pp">'+p.p+' TL</span>'+
+      '<a class="pbtn" href="https://wa.me/'+WA+'?text='+encodeURIComponent(msg)+'" target="_blank" rel="noopener">WhatsApp’tan sipariş</a></div></div>';
+
+    var w=Math.min(innerWidth-32,440),h=Math.min(innerHeight-48,600);
+    var l=(innerWidth-w)/2,t=(innerHeight-h)/2;
+    panel.style.width=w+'px';panel.style.height=h+'px';
+    panel.style.left=l+'px';panel.style.top=t+'px';
+    var r=src?src.getBoundingClientRect():{left:l,top:t,width:w,height:h};
+    var sx=Math.max(.18,r.width/w),sy=Math.max(.18,r.height/h);
+    var dx=(r.left+r.width/2)-(l+w/2),dy=(r.top+r.height/2)-(t+h/2);
+    panel.style.transition='none';
+    panel.style.transform='translate('+dx.toFixed(1)+'px,'+dy.toFixed(1)+'px) scale('+sx.toFixed(3)+','+sy.toFixed(3)+')';
+    panel.classList.add('on');pv.classList.add('on');
+    requestAnimationFrame(function(){
+      panel.style.transition='transform .62s cubic-bezier(.34,1.56,.64,1),opacity .3s';
+      panel.style.transform='translate(0,0) scale(1,1)';
+    });
+    document.documentElement.style.overflow='hidden';
+    panel.querySelector('.pclose').addEventListener('click',closeProduct);
+  }
+  function closeProduct(){
+    if(!open)return;open=false;
+    panel.style.transform='translate(0,10px) scale(.9)';
+    panel.classList.remove('on');pv.classList.remove('on');
+    document.documentElement.style.overflow='';
+  }
+  pv.addEventListener('click',closeProduct);
+  addEventListener('keydown',function(e){if(e.key==='Escape')closeProduct()});
+
+  render('doner');
+  bar.firstChild.classList.add('on');
+})();
+</script>
+
+<script>
+/* ===== Dokunma: basılma animasyonu + dokunulan noktadan yayılan ışık ===== */
+(function(){
+  var RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(RM)return;
+  document.addEventListener('pointerdown',function(e){
+    var t=e.target.closest('a,button,.pcard,.cat,.card,.steps li,.product dl>div');
+    if(!t)return;
+    t.classList.remove('is-press');void t.offsetWidth;t.classList.add('is-press');
+    var s=document.createElement('span');
+    var d=Math.max(t.offsetWidth,t.offsetHeight,120)*1.5;
+    s.className='rip';
+    s.style.width=d+'px';s.style.height=d+'px';
+    s.style.left=e.clientX+'px';s.style.top=e.clientY+'px';
+    document.body.appendChild(s);
+    setTimeout(function(){s.remove()},760);
+  },{passive:true});
+})();
+</script>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getAuth, onAuthStateChanged, signInWithPopup, GoogleAuthProvider, signInWithEmailAndPassword,
+  createUserWithEmailAndPassword, updateProfile, sendPasswordResetEmail, verifyPasswordResetCode,
+  confirmPasswordReset, signOut, setPersistence, browserLocalPersistence } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+
+/* >>> Firebase konsolundan aldığın ayarları buraya yapıştır <<< */
+const firebaseConfig = {
+  apiKey: "AIzaSyARPp9gW33rmIbMneFPAWKUFzD0mCINGhs",
+  authDomain: "hekimsalgam-d36cd.firebaseapp.com",
+  projectId: "hekimsalgam-d36cd",
+  appId: "1:1082564763444:web:c5020cc45a4cffefe94f61"
+};
+
+var $=function(q,r){return (r||document).querySelector(q)},$$=function(q,r){return Array.prototype.slice.call((r||document).querySelectorAll(q))};
+var am=$('#am'),btn=$('#loginBtn'),auth=null,oob=null;
+var configured = firebaseConfig.apiKey.indexOf('BURAYA')!==0, initErr='';
+if(configured){ try{ auth=getAuth(initializeApp(firebaseConfig)); auth.languageCode='tr'; setPersistence(auth,browserLocalPersistence).catch(function(){}); }catch(e){ configured=false; initErr=(e&&e.code)||(e&&e.message)||'bilinmeyen'; } }
+
+function view(v){
+  $$('[data-v]',am).forEach(function(x){x.classList.toggle('on',x.dataset.v===v)});
+  $$('[data-msg]',am).forEach(function(m){m.className='msg';m.textContent=''});
+  var first=$('[data-v="'+v+'"] input',am);
+  if(first&&matchMedia('(hover:hover)').matches)setTimeout(function(){first.focus()},50);
+}
+function openAm(v){am.classList.add('on');document.documentElement.style.overflow='hidden';view(v)}
+function closeAm(){am.classList.remove('on');document.documentElement.style.overflow='';oob=null}
+function msg(kind,text){var m=$('[data-v].on [data-msg]',am);if(m){m.className='msg '+kind;m.textContent=text}}
+function trErr(e){
+  var c=(e&&e.code)||'';
+  var t={
+    'auth/invalid-email':'E-posta adresi geçersiz.',
+    'auth/missing-email':'E-posta adresini yaz.',
+    'auth/missing-password':'Şifreni yaz.',
+    'auth/invalid-credential':'E-posta veya şifre yanlış.',
+    'auth/wrong-password':'E-posta veya şifre yanlış.',
+    'auth/user-not-found':'E-posta veya şifre yanlış.',
+    'auth/email-already-in-use':'Bu e-posta ile zaten hesap var. Giriş yapmayı dene.',
+    'auth/weak-password':'Şifre en az 6 karakter olmalı.',
+    'auth/too-many-requests':'Çok fazla deneme yapıldı. Biraz bekleyip tekrar dene.',
+    'auth/network-request-failed':'İnternet bağlantını kontrol et.',
+    'auth/popup-closed-by-user':'Google penceresi kapatıldı.',
+    'auth/cancelled-popup-request':'Google penceresi kapatıldı.',
+    'auth/popup-blocked':'Tarayıcı Google penceresini engelledi. İzin verip tekrar dene.',
+    'auth/unauthorized-domain':'Bu site adresi Firebase\'de yetkili alan adı olarak eklenmemiş.',
+    'auth/expired-action-code':'Bu bağlantının süresi dolmuş. Yeniden sıfırlama e-postası iste.',
+    'auth/invalid-action-code':'Bu bağlantı geçersiz veya daha önce kullanılmış.',
+    'auth/operation-not-allowed':'Bu giriş yöntemi Firebase\'de henüz açılmamış.'
+  };
+  return t[c]||'Bir hata oldu, tekrar dene.';
+}
+function busy(el,on){if(el)el.disabled=on}
+function needCfg(){ if(!configured){ msg('err',initErr?('Firebase başlatılamadı: '+initErr):'Giriş sistemi henüz bağlanmadı (Firebase ayarları eksik).'); return true } return false }
+
+btn.addEventListener('click',function(){ (auth&&auth.currentUser)?openAm('account'):openAm('login') });
+$('#amX').addEventListener('click',closeAm);
+am.addEventListener('click',function(e){ if(e.target===am)closeAm() });
+addEventListener('keydown',function(e){ if(e.key==='Escape'&&am.classList.contains('on'))closeAm() });
+$$('[data-go]',am).forEach(function(b){b.addEventListener('click',function(){view(b.dataset.go)})});
+$$('[data-eye]',am).forEach(function(b){b.addEventListener('click',function(){
+  var i=b.parentElement.querySelector('input'),show=i.type==='password';i.type=show?'text':'password';b.textContent=show?'Gizle':'Göster';
+})});
+am.addEventListener('keydown',function(e){ if(e.key==='Enter'&&e.target.tagName==='INPUT'){ var g=e.target.closest('[data-v]').querySelector('.go'); if(g)g.click() } });
+
+$$('[data-google]',am).forEach(function(b){b.addEventListener('click',function(){
+  if(needCfg())return; busy(b,true);
+  signInWithPopup(auth,new GoogleAuthProvider()).then(closeAm).catch(function(e){msg('err',trErr(e))}).then(function(){busy(b,false)});
+})});
+
+$('#lGo').addEventListener('click',function(){
+  if(needCfg())return; var b=this,em=$('#lE').value.trim(),pw=$('#lP').value;
+  if(!em||!pw){msg('err','E-posta ve şifreni yaz.');return}
+  busy(b,true);
+  signInWithEmailAndPassword(auth,em,pw).then(closeAm).catch(function(e){msg('err',trErr(e))}).then(function(){busy(b,false)});
+});
+
+$('#rGo').addEventListener('click',function(){
+  if(needCfg())return; var b=this,nm=$('#rN').value.trim(),em=$('#rE').value.trim(),pw=$('#rP').value;
+  if(!em||!pw){msg('err','E-posta ve şifre gerekli.');return}
+  busy(b,true);
+  createUserWithEmailAndPassword(auth,em,pw).then(function(c){ return nm?updateProfile(c.user,{displayName:nm}):null }).then(function(){ setBtn(auth.currentUser); closeAm() })
+    .catch(function(e){msg('err',trErr(e))}).then(function(){busy(b,false)});
+});
+
+$('#fGo').addEventListener('click',function(){
+  if(needCfg())return; var b=this,em=$('#fE').value.trim();
+  if(!em){msg('err','E-posta adresini yaz.');return}
+  busy(b,true);
+  sendPasswordResetEmail(auth,em).then(function(){msg('ok','Eğer bu e-posta ile bir hesap varsa, şifre sıfırlama bağlantısı gönderildi. Gelen kutunu ve spam klasörünü kontrol et.')})
+    .catch(function(e){msg('err',trErr(e))}).then(function(){busy(b,false)});
+});
+
+$('#nGo').addEventListener('click',function(){
+  if(needCfg()||!oob)return; var b=this,pw=$('#nP').value;
+  if(pw.length<6){msg('err','Şifre en az 6 karakter olmalı.');return}
+  busy(b,true);
+  confirmPasswordReset(auth,oob,pw).then(function(){oob=null;view('login');msg('ok','Şifren değişti. Yeni şifrenle giriş yapabilirsin.')})
+    .catch(function(e){msg('err',trErr(e))}).then(function(){busy(b,false)});
+});
+
+$('#outGo').addEventListener('click',function(){ signOut(auth).then(closeAm) });
+
+function setBtn(u){
+  if(u){var n=(u.displayName||u.email||'Hesabım').split(' ')[0];btn.textContent=n;$('#acName').textContent='Merhaba, '+(u.displayName||'hoş geldin');$('#acMail').textContent=u.email||''}
+  else btn.textContent='Giriş yap';
+}
+if(auth) onAuthStateChanged(auth,setBtn);
+
+/* Şifre sıfırlama e-postasındaki bağlantı siteye döndüyse yeni şifre ekranını aç */
+(function(){
+  var q=new URLSearchParams(location.search);
+  if(auth&&q.get('mode')==='resetPassword'&&q.get('oobCode')){
+    oob=q.get('oobCode');
+    verifyPasswordResetCode(auth,oob).then(function(em){openAm('newpass');$('#npSub').textContent=em+' için yeni şifreni yaz.'})
+      .catch(function(e){openAm('reset');msg('err',trErr(e))});
+    history.replaceState(null,'',location.pathname+location.hash);
+  }
+})();
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"edd0c47c6a254954a191049eb4eb9b16","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
